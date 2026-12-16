@@ -3,7 +3,7 @@
 # The Timewind app can stay open: its files are renamed out of the way (Windows allows that
 # for a running program) and the new version starts the next time you open it.
 $ErrorActionPreference = 'Stop'
-$repo    = 'physare/driftwerk'
+$repo    = 'physare/timewind'
 $home_   = Join-Path $env:LOCALAPPDATA 'Timewind'
 $current = Join-Path $home_ 'version.txt'
 $log     = Join-Path $home_ 'update.log'
